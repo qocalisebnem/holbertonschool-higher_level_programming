@@ -1,0 +1,1 @@
+This folder is about if-else statement,loops and functions etc in python
