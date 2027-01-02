@@ -2,8 +2,8 @@
 def element_at(my_list, idx):
 
     if idx < 0:
-        return "Element at index {:d} is None".format(idx)
+        return None
     elif idx >= len(my_list):
-        return "Element at index {:d} is None".format(idx)
+        return None
     else:
         return "Element at index {:d} is {}".format(idx, my_list[idx])
