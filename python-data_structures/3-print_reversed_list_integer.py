@@ -2,4 +2,5 @@
 def print_reversed_list_integer(my_list=[]):
 
     new_list = list(reversed(my_list))
-    print("{:d} \n".format(new_list))
+    for num in new_list:
+        print("{}".format(num))
